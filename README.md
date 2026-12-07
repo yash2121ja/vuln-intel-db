@@ -61,7 +61,7 @@ docker compose up -d
 | Data Sources | **3** |
 | Ecosystems Covered | **0** |
 | KEV (Actively Exploited) | **0** |
-| Last Updated | Dec 06, 2026 23:52 UTC |
+| Last Updated | Dec 07, 2026 05:52 UTC |
 
 ### Severity Breakdown
 
