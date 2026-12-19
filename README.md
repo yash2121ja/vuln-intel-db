@@ -57,26 +57,26 @@ docker compose up -d
 
 | Metric | Value |
 |--------|-------|
-| Total Advisories | **304,201** |
+| Total Advisories | **304,293** |
 | Data Sources | **3** |
 | Ecosystems Covered | **0** |
 | KEV (Actively Exploited) | **0** |
-| Last Updated | Dec 19, 2026 03:39 UTC |
+| Last Updated | Dec 19, 2026 11:25 UTC |
 
 ### Severity Breakdown
 
 | Severity | Count | Distribution |
 |----------|------:|-------------|
-| &#x1F534; CRITICAL | 24,336 | `███` 8% |
-| &#x1F7E0; HIGH | 82,134 | `██████████` 27% |
-| &#x1F7E1; MEDIUM | 127,764 | `████████████████` 42% |
-| &#x1F535; LOW | 69,966 | `█████████` 23% |
+| &#x1F534; CRITICAL | 24,343 | `███` 8% |
+| &#x1F7E0; HIGH | 82,159 | `██████████` 27% |
+| &#x1F7E1; MEDIUM | 127,803 | `████████████████` 42% |
+| &#x1F535; LOW | 69,987 | `█████████` 23% |
 
 ### Advisories by Source
 
 | Source | Count | Share |
 |--------|------:|-------|
-| debian | 236,471 | `██████████████████████████████████████` 77.7% |
+| debian | 236,563 | `██████████████████████████████████████` 77.7% |
 | alpine | 52,130 | `████████` 17.1% |
 | ghsa | 15,600 | `██` 5.1% |
 
